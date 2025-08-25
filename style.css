@@ -1,0 +1,91 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: gilroy;
+}
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+body {
+  background-color: #111;
+  padding: 20px;
+}
+#box {
+  height: 300px;
+  width: 300px;
+  background-color: red;
+  border-radius: 10px;
+  position: absolute;
+  /* here below very impotant */
+  animation-name: anime;
+  animation-duration: 2s;
+  animation-delay: 1s;
+  animation-fill-mode: forwards; /* ye last main yane final jagah per jakar ruk jayega */
+  animation-iteration-count: infinite;
+  animation-direction: alternate;
+  animation-timing-function: ease-in;
+}
+
+h1 {
+  font-size: 50px;
+  color: white;
+  font-weight: 600;
+}
+
+h1::after{
+    content: ' Like kar do';
+    background-color: royalblue;
+    font-size: 20px;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+h1::before{
+    content: 'hii ';
+    background-color: red;
+    font-size: 20px;
+    padding: 5px 10px;
+}
+
+/* css anmation */
+
+/*1) animation */
+/* 2) application of animatiomn */
+/* keyframe ka namw kuchh bhi rakh sakte hai maine anime rakha hai */
+
+@keyframes anime {
+  /* from{
+      left: 0;
+      top: 0;
+      rotate: 0;      
+      background-color: red;
+    }
+    to{
+        left: 70%;
+        rotate: 360deg;
+        top:50%;
+        background-color: blue;
+    } */
+
+  0%{
+        left: 0;
+      top: 0;
+      rotate: 0;      
+      background-color: red;
+    }
+    50%{
+        left: 70%;
+        top:0;
+        background-color: green;
+    }
+    100%{
+        left: 70%;
+        rotate: 360deg;
+        top:50%;
+        background-color: blue;
+    }
+
+  /* here start from h1p */
+}
